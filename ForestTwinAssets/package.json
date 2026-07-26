@@ -1,0 +1,16 @@
+{
+  "name": "com.foresttwin.ui-assets",
+  "version": "1.0.0",
+  "displayName": "Forest Twin UI Assets",
+  "description": "森林数字孪生系统 UI 素材包 - 科技风格 UI 组件",
+  "unity": "2022.1",
+  "keywords": [
+    "ui",
+    "forest",
+    "digital-twin",
+    "sci-fi"
+  ],
+  "author": {
+    "name": "Forest Twin System"
+  }
+}
